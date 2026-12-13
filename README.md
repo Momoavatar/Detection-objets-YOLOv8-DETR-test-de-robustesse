@@ -2,8 +2,6 @@
 
 Projet de vision par ordinateur comparant deux familles de détecteurs d'objets, **YOLOv8** (CNN, une seule passe) et **DETR** (Transformer, sans ancres), sur un jeu de données de poissons de récif. Le projet inclut aussi une **étude de robustesse de YOLOv8 face aux attaques adversariales** (FGSM, PGD, DeepFool).
 
-> Projet réalisé par **Mouhamed NGOM** (classe INGC3), sous la direction de **M. KEITA**.
-
 ---
 
 ## 📑 Sommaire
