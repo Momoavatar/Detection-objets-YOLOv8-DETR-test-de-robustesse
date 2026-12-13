@@ -50,10 +50,17 @@ Le dataset est téléchargé au format **YOLOv8** pour YOLO et au format **COCO*
 ## 📁 Structure du dépôt
 
 ```
-.
-├── Fish_species_yolo_detr.ipynb                          # Notebook complet (YOLOv8, DETR, attaques)
-├── Detection_d_objets_avec_les_modeles_YOLO_et_DETR.pptx # Présentation du projet
-├── assets/                                               # Figures utilisées dans ce README
+Détection-objets-YOLOv8-DETR-test-de-robustesse
+├── assets/                                                  # Figures utilisées dans le README
+    ├── confusion_matrix.png
+    ├── detr_coco_eval.png
+    ├── pr_curve.png
+├── runs_backup2final                                        # resultats train/predict/val du modele yolo
+    ├── predict/
+    ├── train/
+    ├── val/
+├── Fish_species_yolo_detr(1).ipynb                          # Notebook complet (YOLOv8, DETR, attaques)
+├── Detection_d_objets_avec_les_modeles_YOLO_et_DETR.pptx    # Présentation du projet
 └── README.md
 ```
 
