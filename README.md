@@ -244,6 +244,11 @@ Trois types d'attaques adversariales sont appliquées au modèle YOLOv8 entraîn
 
 ## 👤 Auteur
 
-**Mouhamed NGOM** : classe INGC3
+**Mouhamed NGOM** 
+Ingénieur en Données et Intelligence Artificielle
+
+- GitHub : [@Momoavatar](https://github.com/Momoavatar)
+- Email : [ngommouhamed718@gmail.com](mailto\:ngommouhamed718@gmail.com)
+
 
 <!-- Ajoutez ici vos liens : LinkedIn, e-mail, etc. -->
