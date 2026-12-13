@@ -72,13 +72,13 @@ pip install matplotlib numpy pillow torch torchvision
 
 ### 🔑 Clé API Roboflow
 
-Le téléchargement du dataset nécessite une clé API Roboflow. **Ne l'écrivez jamais en dur dans le notebook** : utilisez une variable d'environnement ou les *Secrets* de Colab.
+Le téléchargement du dataset nécessite une clé API Roboflow.
 
 ```python
 import os
 from roboflow import Roboflow
 
-rf = Roboflow(api_key=os.environ["ROBOFLOW_API_KEY"])
+rf = Roboflow(api_key=os.environ["*Secrets"])
 project = rf.workspace("sonalyst").project("fish-species-mega")
 dataset = project.version(1).download("yolov8")   # ou "coco" pour DETR
 ```
