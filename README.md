@@ -201,7 +201,7 @@ yolo detect predict model=runs/detect/train/weights/best.pt source=Fish-Species-
 
 ## 🛡️ Partie 3 : Robustesse de YOLOv8 aux attaques adversariales
 
-Trois attaques en boîte blanche sont appliquées au modèle YOLOv8 entraîné. La fonction de perte utilisée est l'opposé de la confiance moyenne de détection : l'attaque cherche à la réduire.
+Trois types d'attaques adversariales sont appliquées au modèle YOLOv8 entraîné. La fonction de perte utilisée est l'opposé de la confiance moyenne de détection : l'attaque cherche à la réduire.
 
 | Attaque | Principe | Paramètres (notebook) |
 |---------|----------|------------------------|
@@ -245,6 +245,5 @@ Trois attaques en boîte blanche sont appliquées au modèle YOLOv8 entraîné. 
 ## 👤 Auteur
 
 **Mouhamed NGOM** : classe INGC3
-Encadrant : **M. KEITA**
 
 <!-- Ajoutez ici vos liens : LinkedIn, e-mail, etc. -->
