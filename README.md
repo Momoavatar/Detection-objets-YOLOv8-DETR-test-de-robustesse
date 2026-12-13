@@ -85,7 +85,7 @@ Le téléchargement du dataset nécessite une clé API Roboflow.
 import os
 from roboflow import Roboflow
 
-rf = Roboflow(api_key=os.environ["*Secrets"])
+rf = Roboflow(api_key=os.environ["votre cle secret"])
 project = rf.workspace("sonalyst").project("fish-species-mega")
 dataset = project.version(1).download("yolov8")   # ou "coco" pour DETR
 ```
